@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Russell Sheikh — Video Editor & Colorist</title>
+<meta name="description" content="Russell Sheikh, video editor and colorist based in Bangladesh. Explore video editing, color grading and graphic design.">
+<style>
+@font-face{font-family:Bebas;src:url(display.ttf)}*{box-sizing:border-box}html{scroll-behavior:smooth;--accent:#ff602d;--pad:6vw;background:#101010;color:#faf6ed;font:16px Arial,sans-serif}body,h1,h2,p{margin:0}a,button{color:inherit;text-decoration:none;font:inherit}button{cursor:pointer;border:0;background:none;padding:0}button:hover,a:hover{color:var(--accent)}header,nav,.row,.pill,.controls,footer{display:flex;align-items:center}header,.row,footer{justify-content:space-between}header{padding:22px var(--pad);position:absolute;inset:0 0 auto;z-index:2;background:linear-gradient(#0009,transparent)}.logo{font: bold 2rem Arial;letter-spacing:-.11em}.logo span{color:var(--accent)}nav{gap:38px;font-size:.94rem}.outline,.pill{border-radius:40px;padding:13px 23px;border:1px solid #ffffff80;font-size:.94rem}.outline:hover{border-color:var(--accent)}
+.hero{height:clamp(650px,82svh,990px);position:relative;display:flex;align-items:center;padding:72px var(--pad) 0;isolation:isolate;background:#190f0c}.hero>img,.hero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 53%;z-index:-2}.hero:before{content:'';z-index:-1;background:linear-gradient(90deg,#050606ad,transparent 72%),linear-gradient(transparent 72%,#090909aa)}
+h1,h2{font:normal min(13.4vw,23svh,224px)/.84 Bebas,Impact,sans-serif;letter-spacing:-.02em}h1{margin:24px 0 30px}.small{font: .88rem monospace;letter-spacing:.13em;text-transform:uppercase}.pill{background:var(--accent);color:#100e0c;gap:13px;font-weight:600;border:none;padding:17px 24px}.pill:hover{color:#111;background:#fff}.play{border-left:12px solid;border-top:8px solid transparent;border-bottom:8px solid transparent}.controls{position:absolute;bottom:6%;right:var(--pad);gap:12px}.controls button,.close{border:1px solid #fff9;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}.controls button:before{content:'';width:9px;height:9px;transform:rotate(45deg);border-top:2px solid;border-right:2px solid;margin-right:4px}.controls button:first-of-type:before{transform:rotate(225deg);margin:0 0 0 4px}.controls span{margin-right:10px;font:14px monospace}
+section,footer{padding:64px var(--pad);border-bottom:1px solid #333}h2{font-size:clamp(3.2rem,5.5vw,7rem);line-height:1}.filters{display:flex;gap:26px;flex-wrap:wrap}.filters button{color:#bbb;font-size:.96rem;padding:9px 0}.filters button[aria-pressed=true],.filters button:hover{color:var(--accent)}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:32px}.card{text-align:left}.card img{width:100%;aspect-ratio:1.55;object-fit:cover;display:block;margin-bottom:18px;transition:.3s}.card:hover img{filter:brightness(1.22)}strong{font-size:1.4rem}small{display:block;color:#bbb;margin-top:8px;font-size:.92rem}p{max-width:615px;line-height:1.6;color:#ccc;font-size:1.16rem}#about,#contact{gap:38px;align-items:flex-start}#contact a{display:inline-block;margin:8px 18px 8px 0;color:var(--accent);overflow-wrap:anywhere}footer{padding-block:26px;font-size:.9rem}dialog{width:min(94vw,1000px);padding:0;background:#131313;color:white;border:0}dialog::backdrop{background:#000d}dialog .row{padding:12px 20px;gap:20px}video,iframe,dialog img{display:block;width:100%;max-height:72svh;object-fit:contain;border:none}iframe{aspect-ratio:16/9}dialog p{padding:18px;font-size:1rem}.close{font-size:1.6rem;flex-shrink:0}
+@media(max-width:800px){.row:not(dialog .row){align-items:start;flex-direction:column;gap:16px}#grid{grid-template-columns:1fr}.filters{gap:14px}.filters button{font-size:.875rem}section{padding-block:42px}nav{gap:20px}.hero{height:76svh;min-height:570px}.hero>img{object-position:73% center}h1{font-size:clamp(6rem,20vw,9rem)}.controls{bottom:24px}.outline{padding:10px 14px}.small{font-size:.76rem;letter-spacing:.08em}}
+@media(max-width:540px){.hero>img{object-position:79% center}.hero{padding-top:0}.controls span{font-size:12px}nav{font-size:.88rem}.pill{font-size:.875rem;padding:15px 18px}.filters{column-gap:16px;row-gap:0}.logo{font-size:1.7rem}#grid{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><a class="logo" href="#home" aria-label="Russell Sheikh home">RS<span>.</span></a><nav><a href="#work">Work</a><a href="#about">About</a></nav><a class="outline" href="#contact">Contact</a></header>
+<main><div class="hero" id="home"><img id="hero" src="still0.webp" alt=""><div><div class="small">Video Editor &amp; Colorist</div><h1>Russell<br>Sheikh</h1><button class="pill" id="reel"><i class="play"></i><span>Play sample reel</span></button></div>
+<div class="controls"><span id="count" aria-live="polite">01 / 04</span><button aria-label="Previous still"></button><button aria-label="Next still"></button></div></div>
+<section id="work"><div class="row"><h2>Selected Work</h2><div class="filters"></div></div><div id="grid"></div></section>
+<section class="row" id="about"><h2>About me</h2><p>I’m Russell, a video editor and colorist based in Bangladesh. I cut documentaries, short films and social videos. I love finding the moment to hold a shot, letting a sound lead into the next scene and using color to bring the whole story together.</p></section>
+<section class="row" id="contact"><h2>Let's work together</h2><div id="links"></div></section></main>
+<footer>© Russell Sheikh<a href="#home">Back to top</a></footer>
+<dialog><div class="row"><b></b><button class="close" aria-label="Close">×</button></div><div id="media"></div></dialog>
+<script src="portfolio.js"></script><script>
+const $=s=>document.querySelector(s),dialog=$('dialog'),media=$('#media'),covers=['still0.webp',...profile.projects.map(p=>p.cover)]
+let n=0
+document.querySelectorAll('.controls button').forEach((b,i)=>b.onclick=()=>{n=(n+(i?1:-1)+covers.length)%covers.length;$('#hero').src=covers[n];count()})
+function count(){$('#count').textContent=[n+1,covers.length].map(v=>String(v).padStart(2,'0')).join(' / ')}count()
+function openMedia(title,url,cover){
+ $('dialog b').textContent=title
+ let el
+ if(!url){el=document.createElement('img');el.alt=title;el.src=cover}
+ else if(/youtu\.be|youtube\.com/.test(url)){
+ let id=url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/)?.[1]
+ el=document.createElement('iframe');el.title=title;el.allowFullscreen=true;el.allow='autoplay; encrypted-media';el.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'
+ }else{el=document.createElement('video');el.controls=true;el.autoplay=true;el.playsInline=true;el.src=url}
+ media.replaceChildren(el)
+ if(el.tagName==='IFRAME'){let a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Watch on YouTube';a.style='display:block;padding:16px';media.append(a)}
+ dialog.showModal()
+}
+$('.close').onclick=()=>dialog.close();dialog.onclose=()=>media.replaceChildren()
+if(profile.reel)$('#reel span').textContent='Play showreel'
+$('#reel').onclick=()=>openMedia(profile.reel?'Showreel':'Sample reel · AI-generated stills',profile.reel||'sample.mp4')
+for(let cat of ['All',...new Set(profile.projects.map(p=>p.category))]){
+ let b=document.createElement('button');b.textContent=cat;$('.filters').append(b)
+ b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b))
+ $('#grid').replaceChildren()
+ for(let p of profile.projects.filter(p=>cat==='All'||cat===p.category)){
+ let c=document.createElement('button');c.className='card';c.innerHTML='<img alt=""><strong></strong><small></small>';c.firstChild.src=p.cover;c.children[1].textContent=p.title
+ let demo=/^still[123]\.webp$/.test(p.cover)&&!p.video
+ c.lastChild.textContent=p.category+(demo?' · Sample concept':'')
+ c.onclick=()=>openMedia(p.title+(demo?' · AI-generated concept':''),p.video,p.cover);$('#grid').append(c)
+ }
+ }}
+$('.filters button').click()
+for(let k of ['email','instagram','youtube','behance'])if(profile[k]){
+ let a=document.createElement('a');a.href=(k==='email'?'mailto:':'')+profile[k];a.textContent=k==='email'?profile[k]:({instagram:'Instagram',youtube:'YouTube',behance:'Behance'})[k];$('#links').append(a)}
+if(!$('#links').children.length)$('#links').textContent='Contact details coming soon.'
+</script></body></html>
